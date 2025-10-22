@@ -41,3 +41,14 @@ CityLens/
 └── README.md                      # Project documentation
 
 ```
+
+## 🧩 Run Locally
+
+1. Install dependencies
+   ```bash
+   npm install
+   ```
+2. Add your API keys to `config.example.js`
+3. npm run dev
+4. Visit in your browser
+   👉 http://localhost:3000
