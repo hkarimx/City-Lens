@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>City Lens</title>
+    <meta
+      name="description"
+      content="City Lens — weather, news, and photos for any city"
+    />
+    <link rel="stylesheet" href="./public/css/style.css" />
+    <link rel="icon" href="./public/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header>
+      <h1>City Lens</h1>
+      <p class="tagline">
+        Discover weather, news, and photos from cities worldwide
+      </p>
+    </header>
+
+    <main>
+      <section class="search-section">
+        <form id="cityForm" class="search-form" role="search">
+          <label for="city" class="visually-hidden">Enter city name</label>
+          <input
+            id="city"
+            name="city"
+            placeholder="Enter a city name…"
+            required
+            autocomplete="off"
+          />
+          <button type="submit">Explore</button>
+        </form>
+      </section>
+
+      <div class="results-grid">
+        <article id="weather" class="card">
+          <h2 class="card-title">Weather</h2>
+          <div class="card-content">
+            <p class="placeholder-text">Enter a city to see weather</p>
+          </div>
+        </article>
+        <article id="news" class="card">
+          <h2 class="card-title">News</h2>
+          <div class="card-content">
+            <p class="placeholder-text">Enter a city to see news</p>
+          </div>
+        </article>
+        <article id="photo" class="card">
+          <h2 class="card-title">Photos</h2>
+          <div class="card-content">
+            <p class="placeholder-text">Enter a city to see a photo</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer><p>Powered by OpenWeather, NewsAPI, GNews and Unsplash</p></footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
